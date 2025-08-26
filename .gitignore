@@ -1,0 +1,6 @@
+# Archivos generados
+__pycache__/
+*.pyc
+
+# Archivos de entorno
+.env
